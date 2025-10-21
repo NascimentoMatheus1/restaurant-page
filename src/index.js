@@ -1,8 +1,25 @@
 import "./styles.css";
 import logoImage from "./images/logo.png";
-const content = document.getElementById('content')
+import { menuPageLoad } from "./menu";
+
+const homeButton = document.getElementById('home-btn');
+const menuButton = document.getElementById('menu-btn');
+const content = document.getElementById('content');
+
+homeButton.addEventListener('click', (e) => {
+    e.preventDefault();
+    initialPageLoad();
+})
+
+menuButton.addEventListener('click', (e) => {
+    e.preventDefault();
+    menuPageLoad();
+})
 
 function initialPageLoad(){
+    content.innerHTML = '';
+
+    const documentFragment = document.createDocumentFragment();
     const home = document.createElement('div');
     home.id = 'home'
 
@@ -17,11 +34,12 @@ function initialPageLoad(){
 
     const p2 = document.createElement('p');
     p2.innerText = 'Faça um pedido';
-    home.appendChild(h2);
-    home.appendChild(p1);
-    home.appendChild(image);
-    home.appendChild(p2);
-    content.appendChild(home);
+    documentFragment.append(h2);
+    documentFragment.append(p1);
+    documentFragment.append(image);
+    documentFragment.append(p2);
+    home.append(documentFragment);
+    content.append(home);
 }
 
 initialPageLoad();

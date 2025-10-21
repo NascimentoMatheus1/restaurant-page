@@ -57,6 +57,7 @@ header{
   background-color: rgba(0, 0, 0, 0.556);
   font-size: 24px;
   color: white;
+  box-sizing: border-box;
 }
 
 #home{
@@ -80,4 +81,42 @@ header{
   height: 400px;
   width: 400px;
   border: 1px solid black;
+}
+
+#menu{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.pratos{
+  width: 500px;
+  padding: 20px 40px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  background-color: rgba(0, 0, 0, 0.885);
+}
+
+.pratos h2{
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.pratos p{
+  margin-left: 20px;
+  text-align: justify;
+}
+
+#about > div{
+  margin-bottom: 50px;
+}
+
+#about > div > *{
+  margin-bottom: 10px;
+}
+
+#about > div > p {
+  margin-left: 20px;
+  text-align: justify;
 }
