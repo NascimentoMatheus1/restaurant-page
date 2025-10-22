@@ -1,9 +1,12 @@
 import "./styles.css";
 import logoImage from "./images/logo.png";
 import { menuPageLoad } from "./menu";
+import { aboutPageLoad } from "./about";
 
 const homeButton = document.getElementById('home-btn');
 const menuButton = document.getElementById('menu-btn');
+const aboutButton = document.getElementById('about-btn');
+
 const content = document.getElementById('content');
 
 homeButton.addEventListener('click', (e) => {
@@ -14,6 +17,11 @@ homeButton.addEventListener('click', (e) => {
 menuButton.addEventListener('click', (e) => {
     e.preventDefault();
     menuPageLoad();
+})
+
+aboutButton.addEventListener('click', (e) => {
+    e.preventDefault();
+    aboutPageLoad();
 })
 
 function initialPageLoad(){
